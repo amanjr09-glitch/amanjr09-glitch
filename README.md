@@ -1,28 +1,43 @@
-# Vaibhav Pal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Vaibhav Pal. Senior full-stack engineer and two-time founder, Bengaluru. I build what removes the busywork between you and the real work. 1,869 contributions in the last year, 48 public repositories, on GitHub since 2021. Most of the last year (1,728 contributions) went into private product repositories.">
+</picture>
 
-Senior full-stack engineer and two-time founder in Bengaluru. I build what removes the busywork between you and the real work: developer tools, AI agent plumbing and the product around them.
+<br>
 
-### In numbers
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" width="100%" alt="Selected work">
+</picture>
 
-| 1,869 | 48 | 2021 |
-| :---: | :---: | :---: |
-| contributions in the last year | public repos | shipping on GitHub since |
+<a href="https://github.com/amanjr09-glitch/autoforge">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/autoforge-dark.svg">
+  <img src="assets/autoforge-light.svg" width="100%" alt="autoforge: Runs any coding agent in a local sandbox and turns its work into a pull request. TypeScript.">
+</picture>
+</a>
 
-Most of that year's work (1,728 contributions) is in private product repos, so the graph below undersells it.
+<a href="https://github.com/amanjr09-glitch/ctxfit">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ctxfit-dark.svg">
+  <img src="assets/ctxfit-light.svg" width="100%" alt="ctxfit: Strict token budgets for LLM requests: fits memory, tool schemas and retrieved docs into the context window, and reports what was cut. TypeScript.">
+</picture>
+</a>
 
-### Proof of what I build
+<a href="https://github.com/amanjr09-glitch/durable-workflow">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/durable-workflow-dark.svg">
+  <img src="assets/durable-workflow-light.svg" width="100%" alt="durable-workflow: Crash-safe workflows that run for days: SQLite checkpoints, exponential retries and a human in the loop on Slack. Python, LangGraph.">
+</picture>
+</a>
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [autoforge](https://github.com/amanjr09-glitch/autoforge) | Runs any coding agent in a local sandbox and turns its work into a pull request. | TypeScript |
-| [ctxfit](https://github.com/amanjr09-glitch/ctxfit) | Strict token budgets for LLM requests: fits memory, tool schemas and retrieved docs into the context window and reports what was cut. | TypeScript |
-| [durable-workflow](https://github.com/amanjr09-glitch/durable-workflow) | Crash-safe multi-day workflows with SQLite checkpoints, exponential retries and Slack human-in-the-loop. | Python, LangGraph |
-| [vaibhav-portfolio](https://github.com/amanjr09-glitch/vaibhav-portfolio) | My portfolio site. | TypeScript |
+<a href="https://github.com/amanjr09-glitch/vaibhav-portfolio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vaibhav-portfolio-dark.svg">
+  <img src="assets/vaibhav-portfolio-light.svg" width="100%" alt="vaibhav-portfolio: My portfolio site. TypeScript.">
+</picture>
+</a>
 
-### Activity
+<br>
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=amanjr09-glitch&theme=transparent&hide_border=true" />
-
-### Reach me
-
-[All my links](https://linktr.ee/vxibhxv)
+Elsewhere: [linktr.ee/vxibhxv](https://linktr.ee/vxibhxv)
