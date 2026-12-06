@@ -1,50 +1,28 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
-  <img src="assets/intro-light.svg" width="100%" alt="Vaibhav Pal. Full-stack engineer and two-time founder, Bengaluru. I build what removes the busywork between you and the real work. 1,871 contributions this year, 48 public repos, 30-day longest streak.">
-</picture>
+# Vaibhav Pal
 
-<br><br>
+Senior full-stack engineer and two-time founder in Bengaluru. I build what removes the busywork between you and the real work: developer tools, AI agent plumbing and the product around them.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="Activity since August 2026: 89 active days, 140 contributions on the busiest day.">
-</picture>
+### In numbers
 
-<br><br>
+| 1,869 | 48 | 2021 |
+| :---: | :---: | :---: |
+| contributions in the last year | public repos | shipping on GitHub since |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img src="assets/work-light.svg" width="100%" alt="Selected work">
-</picture>
+Most of that year's work (1,728 contributions) is in private product repos, so the graph below undersells it.
 
-<a href="https://github.com/amanjr09-glitch/autoforge">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/autoforge-dark.svg">
-  <img src="assets/autoforge-light.svg" width="100%" alt="autoforge: Runs any coding agent in a local sandbox and turns its work into a pull request. TypeScript.">
-</picture>
-</a>
+### Proof of what I build
 
-<a href="https://github.com/amanjr09-glitch/ctxfit">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ctxfit-dark.svg">
-  <img src="assets/ctxfit-light.svg" width="100%" alt="ctxfit: Strict token budgets for LLM requests. Fits memory, tool schemas and retrieved docs into the context window, and reports what was cut. TypeScript.">
-</picture>
-</a>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [autoforge](https://github.com/amanjr09-glitch/autoforge) | Runs any coding agent in a local sandbox and turns its work into a pull request. | TypeScript |
+| [ctxfit](https://github.com/amanjr09-glitch/ctxfit) | Strict token budgets for LLM requests: fits memory, tool schemas and retrieved docs into the context window and reports what was cut. | TypeScript |
+| [durable-workflow](https://github.com/amanjr09-glitch/durable-workflow) | Crash-safe multi-day workflows with SQLite checkpoints, exponential retries and Slack human-in-the-loop. | Python, LangGraph |
+| [vaibhav-portfolio](https://github.com/amanjr09-glitch/vaibhav-portfolio) | My portfolio site. | TypeScript |
 
-<a href="https://github.com/amanjr09-glitch/durable-workflow">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/durable-workflow-dark.svg">
-  <img src="assets/durable-workflow-light.svg" width="100%" alt="durable-workflow: Crash-safe workflows that run for days, with SQLite checkpoints, retries and a human in the loop on Slack. Python.">
-</picture>
-</a>
+### Activity
 
-<a href="https://github.com/amanjr09-glitch/vaibhav-portfolio">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vaibhav-portfolio-dark.svg">
-  <img src="assets/vaibhav-portfolio-light.svg" width="100%" alt="vaibhav-portfolio: My portfolio site. TypeScript.">
-</picture>
-</a>
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=amanjr09-glitch&theme=transparent&hide_border=true" />
 
-<br>
+### Reach me
 
-[linktr.ee/vxibhxv](https://linktr.ee/vxibhxv)
+[All my links](https://linktr.ee/vxibhxv)
