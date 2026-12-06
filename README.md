@@ -6,6 +6,13 @@
 <br>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="Shipping since August 2026: contribution graph from the first active week to today.">
+</picture>
+
+<br>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
   <img src="assets/work-light.svg" width="100%" alt="Selected work">
 </picture>
