@@ -21,7 +21,7 @@ Most of that year's work (1,728 contributions) is in private product repos, so t
 
 ### Activity
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=amanjr09-glitch&theme=transparent&hide_border=true" />
+<img alt="GitHub streak" width="100%" src="https://streak-stats.demolab.com/?user=amanjr09-glitch&hide_border=true&card_width=880&background=00000000&ring=8B949E&fire=8B949E&currStreakNum=8B949E&sideNums=8B949E&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&stroke=6E768155" />
 
 ### Reach me
 
