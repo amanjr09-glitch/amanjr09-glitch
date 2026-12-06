@@ -1,19 +1,28 @@
+# Vaibhav Pal
 
-<h1 align="center">Hi<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Vaibhav</h1>
-<h4 align="center">I'm a passionate Full Stack Developer from India.</h4>
+Senior full-stack engineer and two-time founder in Bengaluru. I build what removes the busywork between you and the real work: developer tools, AI agent plumbing and the product around them.
 
-<br/>
+### In numbers
 
-<p align="center">
-    <a href="https://github.com/amanjr09-glitch/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="amanjr09-glitch streak" src="https://github-readme-streak-stats.herokuapp.com/?user=amanjr09-glitch&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
+| 1,869 | 48 | 2021 |
+| :---: | :---: | :---: |
+| contributions in the last year | public repos | shipping on GitHub since |
 
-<br/>
-<p align="right">
-<a href="https://github.com/amanjr09-glitch/github-profile-views-counter">
-<img src="https://komarev.com/ghpvc/?username=amanjr09-glitch">
-</a>
-</p>
+Most of that year's work (1,728 contributions) is in private product repos, so the graph below undersells it.
 
+### Proof of what I build
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [autoforge](https://github.com/amanjr09-glitch/autoforge) | Runs any coding agent in a local sandbox and turns its work into a pull request. | TypeScript |
+| [ctxfit](https://github.com/amanjr09-glitch/ctxfit) | Strict token budgets for LLM requests: fits memory, tool schemas and retrieved docs into the context window and reports what was cut. | TypeScript |
+| [durable-workflow](https://github.com/amanjr09-glitch/durable-workflow) | Crash-safe multi-day workflows with SQLite checkpoints, exponential retries and Slack human-in-the-loop. | Python, LangGraph |
+| [vaibhav-portfolio](https://github.com/amanjr09-glitch/vaibhav-portfolio) | My portfolio site. | TypeScript |
+
+### Activity
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=amanjr09-glitch&theme=transparent&hide_border=true" />
+
+### Reach me
+
+[All my links](https://linktr.ee/vxibhxv)
