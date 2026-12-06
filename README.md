@@ -1,16 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Vaibhav Pal. Senior full-stack engineer and two-time founder, Bengaluru. I build what removes the busywork between you and the real work. 1,869 contributions in the last year, 48 public repositories, on GitHub since 2021. Most of the last year (1,728 contributions) went into private product repositories.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img src="assets/intro-light.svg" width="100%" alt="Vaibhav Pal. Full-stack engineer and two-time founder, Bengaluru. I build what removes the busywork between you and the real work. 1,871 contributions this year, 48 public repos, 30-day longest streak.">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
-  <img src="assets/year-light.svg" width="100%" alt="Shipping since August 2026: contribution graph from the first active week to today.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="Activity since August 2026: 89 active days, 140 contributions on the busiest day.">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
@@ -27,14 +27,14 @@
 <a href="https://github.com/amanjr09-glitch/ctxfit">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ctxfit-dark.svg">
-  <img src="assets/ctxfit-light.svg" width="100%" alt="ctxfit: Strict token budgets for LLM requests: fits memory, tool schemas and retrieved docs into the context window, and reports what was cut. TypeScript.">
+  <img src="assets/ctxfit-light.svg" width="100%" alt="ctxfit: Strict token budgets for LLM requests. Fits memory, tool schemas and retrieved docs into the context window, and reports what was cut. TypeScript.">
 </picture>
 </a>
 
 <a href="https://github.com/amanjr09-glitch/durable-workflow">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/durable-workflow-dark.svg">
-  <img src="assets/durable-workflow-light.svg" width="100%" alt="durable-workflow: Crash-safe workflows that run for days: SQLite checkpoints, exponential retries and a human in the loop on Slack. Python, LangGraph.">
+  <img src="assets/durable-workflow-light.svg" width="100%" alt="durable-workflow: Crash-safe workflows that run for days, with SQLite checkpoints, retries and a human in the loop on Slack. Python.">
 </picture>
 </a>
 
@@ -47,4 +47,4 @@
 
 <br>
 
-Elsewhere: [linktr.ee/vxibhxv](https://linktr.ee/vxibhxv)
+[linktr.ee/vxibhxv](https://linktr.ee/vxibhxv)
